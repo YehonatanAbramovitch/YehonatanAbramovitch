@@ -31,8 +31,12 @@
     <td><img src="https://skillicons.dev/icons?i=python,cpp,c,java,js" alt="Python, C++, C, Java, JavaScript"></td>
   </tr>
   <tr>
-    <td><b>Web & backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="React, Node.js, Express, MongoDB"></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,mongodb,postgres" alt="React, Node.js, Express, Flask, MongoDB, PostgreSQL">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & infrastructure</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,terraform" alt="AWS, Terraform"></td>
   </tr>
   <tr>
     <td><b>Tools & systems</b></td>
