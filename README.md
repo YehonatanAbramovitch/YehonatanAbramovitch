@@ -31,6 +31,7 @@
     <td><img src="https://skillicons.dev/icons?i=python,cpp,c,java,js" alt="Python, C++, C, Java, JavaScript"></td>
   </tr>
   <tr>
+    <td><b>Web & backend</b></td>
     <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,mongodb,postgres" alt="React, Node.js, Express, Flask, MongoDB, PostgreSQL">
     </td>
   </tr>
